@@ -1,0 +1,2 @@
+low-cb item bias mean -0.017140972573472035
+high-cb item bias mean 0.0031525012583098087
